@@ -4,9 +4,9 @@ A free, step-by-step path into AI engineering. It shows one step at a time: watc
 
 **Live site:** https://rocketman6196-create.github.io/ai-engineer-roadmap/
 
-- A Python stage (skippable) and 13 main stages: 53 core lessons, plus a project and a self-check in every stage
-- 50 optional lessons in the "All stages" view
-- Covers Google Colab, local models and fine-tuning a small model
+- A Python stage (skippable) and 14 main stages: 60 core lessons, plus a project and a self-check in every stage
+- 54 optional lessons in the "All stages" view
+- Covers fine-tuning a small model in Google Colab, and deploying with FastAPI, SQL, Docker, cloud and CI/CD
 - Works on phones, in light and dark mode
 
 Progress is stored in your own browser. There are no accounts and no tracking.
