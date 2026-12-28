@@ -70,6 +70,17 @@ footer{border-top:1px solid var(--line);color:var(--soft);padding-block:22px 34p
 <footer class="band"><div class="in"><p id="save">Your progress is saved in this browser.</p><p>Nothing is sent anywhere. Written with Claude. Videos belong to their creators and were picked by title, creator, view count and date on 28 December 2026. AI tools change quickly, so check the official documentation too.</p><p>For a much wider list of topics, see <a href="https://roadmap.sh/ai-engineer">roadmap.sh's AI engineer roadmap</a>.</p></div></footer>
 <script type="application/json" id="data">
 [
+{"zero": 1, "name": "Python basics", "why": "Every later stage uses a little Python. If you already know it, skip this stage.", "build": ["A small program that gets live data from a free API, saves it to a file and prints a short summary."], "done": "It runs on another computer using only the steps in your README.", "qs": [["What is a virtual environment for?", "It keeps each project's packages separate, so updating one project can't break another."], ["What does JSON usually become in Python?", "Dictionaries and lists, which you can read with keys and positions."], ["Why should an API key never be written in your code?", "Anyone who sees the code can use it and spend your money. Keep it in an environment variable, outside Git."]], 
+ "core": [
+  {"id": "py-basics", "n": "Write your first programs", "d": "Variables, conditions, loops and functions cover most of what you need at first.", "v": "Js05B8Z1ivE", "ch": "Tech With Tim", "m": 20, "t": "Write a program that asks for your name and age, then says what year you turn 50."},
+  {"id": "py-course", "n": "Practise the whole language", "d": "Go slower now, and type every example yourself. Spread it over several days.", "v": "K5KVEU3aaeQ", "ch": "Programming with Mosh", "m": 122, "t": "Write a function that takes a list of prices and returns the total and the highest."},
+  {"id": "py-setup", "n": "Set up a project properly", "d": "Each project gets its own folder and its own packages, so they never clash.", "v": "AMdG7IjgSPM", "ch": "Corey Schafer", "m": 27, "t": "Create a new project with uv, add the requests package and run one file."},
+  {"id": "py-api", "n": "Call an API and read JSON", "d": "Talking to an AI model is the same skill: send a request, then read the structured reply.", "v": "Xnbef8F_Yfc", "ch": "Tech With Tim", "m": 17, "t": "Get data from any free API and print one value from it."},
+  {"id": "py-git", "n": "Save your work with Git", "d": "Git keeps every version, and GitHub is where people will look at your projects.", "v": "y-an0v208A0", "ch": "Tech With Diego", "m": 8, "t": "Put your small program on GitHub with a short README."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "py-ai", "n": "Python for AI, the long course", "d": "Over five hours, aimed at AI projects. Use it in place of the shorter lessons if you like one teacher.", "v": "ygXn5nV5qFc", "ch": "Dave Ebbelaar"},
+  {"id": "py-json", "n": "More on JSON", "d": "Reading, changing and saving it.", "v": "-51jxlQaxyA", "ch": "Tech With Tim"},
+  {"id": "py-git2", "n": "Git and GitHub in more depth", "d": "Slower, with branches and undoing mistakes.", "v": "tRZGeaHPoaw", "ch": "Kevin Stratvert"},
+  {"id": "py-how", "n": "How to learn without endless tutorials", "d": "Advice on practising by building.", "v": "XK7IjeTLam8", "ch": "Tech With Tim"}]}]},
 {"name": "Get your bearings", "why": "Learn what the job is and how a language model works, so nothing later feels like magic.", "build": ["Explain to a friend, in one page, what happens between a question and a chatbot's answer."], "done": "Your friend can explain it back to you.", "qs": [["What is the difference between training and inference?", "Training sets the model's weights once, at great cost. Inference runs the finished model to get an answer, every time you call it."], ["How is an AI engineer's work different from an ML engineer's?", "An ML engineer trains and tunes models. An AI engineer builds products around models that already exist."], ["Why must you review code that an AI tool wrote?", "It can look right and still be wrong, insecure or solve a different problem. You are responsible for what you ship."]], 
  "core": [
   {"id": "what-an-ai-engineer-does", "n": "What an AI engineer does", "d": "Builds products on top of models that already exist, and is judged by whether the product works.", "v": "gT1SiZttBDE", "ch": "365 Data Science", "m": 6, "t": "Write one sentence about a product you would like to build."},
@@ -133,17 +144,18 @@ footer{border-top:1px solid var(--line);color:var(--soft);padding-block:22px 34p
   {"id": "keep-agents-simple", "n": "Keep agents simple", "d": "If a fixed sequence of steps would do, use that.", "v": "D7_ipDqhtwk", "ch": "AI Engineer", "m": 15, "t": "Take an idea for an agent and see if plain code could do it."},
   {"id": "give-the-model-tools", "n": "Give the model tools", "d": "You describe a function, the model asks for it, and your code decides whether to run it.", "v": "h8gMhXYAv1k", "ch": "IBM Technology", "m": 5, "t": "Write a clear description for one tool, including when not to use it."},
   {"id": "think-act-look-repeat", "n": "Think, act, look, repeat", "d": "The loop at the heart of nearly every agent.", "v": "vFdIrZyKEwQ", "ch": "Akshay Pachaar", "m": 6, "t": "Act out the loop on paper for \"find me a cheap flight\"."},
-  {"id": "watch-one-built-from-nothing", "n": "Watch one built from nothing", "d": "A live build shows how small the core really is.", "v": "xzXdLRUyjUg", "ch": "AI Engineer", "m": 19, "t": "Write a loop that stops after ten turns, whatever happens."}], 
+  {"id": "watch-one-built-from-nothing", "n": "Watch one built from nothing", "d": "A live build shows how small the core really is.", "v": "HzGOWq5UyjY", "ch": "Tech With Tim", "m": 19, "t": "Write a loop that stops after ten turns, whatever happens."},
+  {"id": "build-the-harness", "n": "Build the harness around it", "d": "The harness is everything around the model: tools, limits, memory, permissions and checks. It often matters as much as the model.", "v": "v5Uqw_HnVL4", "ch": "ByteByteGo", "m": 5, "t": "List the tools, limits and checks around your own agent. Then add one that is missing."}], 
  "extra": [{"name": "", "note": "", "items": [{"id": "try-an-agent-framework", "n": "Try an agent framework", "d": "Google's kit is one example. Compare it with what you wrote by hand.", "v": "44C8u0CDtSo", "ch": "Google for Developers", "m": 19},
   {"id": "one-agent-or-several", "n": "One agent or several", "d": "Splitting the work helps when the parts are truly separate.", "v": "sAm8aGH3hPw", "ch": "Mason Anderson", "m": 7},
   {"id": "teach-reusable-skills", "n": "Teach reusable skills", "d": "Package know-how as files the agent opens only when needed.", "v": "CEvIs9y1uog", "ch": "AI Engineer", "m": 16}]}]},
 {"name": "Connect it to everything", "why": "The Model Context Protocol (MCP) lets one integration work in many AI apps.", "build": ["An MCP server for something you use every week."], "done": "An AI app can use your server without help from you.", "qs": [["What are the host, the client and the server?", "The host is the AI app, the client is its connection to one server, and the server offers the tools and data."], ["What problem does MCP solve?", "You write an integration once, and any app that supports the protocol can use it."], ["What should you check before you connect someone else's server?", "Who made it, what it can read or change, and whether you trust the text it sends back."]], 
  "core": [
-  {"id": "build-a-server-in-python", "n": "Build a server in Python", "d": "Turn your own functions into tools that any compatible app can call.", "v": "DosHnyq78xY", "ch": "freeCodeCamp.org", "m": 73, "t": "Turn one function of your own into a tool."},
-  {"id": "know-who-talks-to-whom", "n": "Know who talks to whom", "d": "The app is the host, it holds clients, and each client talks to one server.", "v": "7KlapF6BfNU", "ch": "Learn with Manoj", "m": 7, "t": "Draw the host, the client and the server, with arrows between them."}], 
+  {"id": "know-who-talks-to-whom", "n": "Know who talks to whom", "d": "The app is the host, it holds clients, and each client talks to one server.", "v": "He8tUwLzLnU", "ch": "Tech With Tim", "m": 30, "t": "Draw the host, the client and the server, with arrows between them."},
+  {"id": "mcp-2026", "n": "See what changed in 2026", "d": "The July 2026 version removed sessions and the opening handshake, so each request now stands alone. Older tutorials may not work.", "v": "f4mI3d-nTrI", "ch": "Better Stack", "m": 7, "t": "Find one older MCP tutorial and spot a part that has changed."},
+  {"id": "build-a-server-in-python", "n": "Build a server in Python", "d": "Turn your own functions into tools that any compatible app can call. This video uses version 2 of the Python SDK.", "v": "eMhswMx7lz0", "ch": "AsyncAdi", "m": 32, "t": "Turn one function of your own into a tool."}], 
  "extra": [{"name": "", "note": "", "items": [{"id": "tools-resources-or-prompts", "n": "Tools, resources or prompts", "d": "Three things a server can offer, each controlled by someone different.", "v": "XXh-lrWTMeQ", "ch": "J-HAYER", "m": 19},
-  {"id": "local-or-remote", "n": "Local or remote", "d": "Run it beside the app, or host it and add sign-in.", "v": "zo0NayrbzvY", "ch": "Ryan Banze", "m": 5},
-  {"id": "do-the-full-workshop", "n": "Do the full workshop", "d": "A long session on building agents around the protocol.", "v": "kQmXtrmQ5Zg", "ch": "AI Engineer", "m": 104}]}]},
+  {"id": "local-or-remote", "n": "Local or remote", "d": "Run it beside the app, or host it and add sign-in.", "v": "zo0NayrbzvY", "ch": "Ryan Banze", "m": 5, "w": "Made before the July 2026 MCP update. Watch it for the ideas, not the code."}]}]},
 {"name": "Prove it works", "why": "A demo works once. A product works on the cases you wrote down.", "build": ["Thirty saved test cases that run every time you change a prompt."], "done": "One command runs all 30 tests and shows what passed.", "qs": [["What should you try before using a model as a judge?", "Fixed checks in code, such as valid JSON or an exact match. They are fast, cheap and repeatable."], ["How do you know whether an AI judge can be trusted?", "Compare its marks with a person's on a sample, and fix the rubric where they disagree."], ["What is a regression test for a prompt?", "Re-running cases that used to pass, to be sure a change has not broken them."]], 
  "core": [
   {"id": "learn-how-evals-work", "n": "Learn how evals work", "d": "Test cases, graders and pass rates, explained quickly.", "v": "3rlYBCDK0K4", "ch": "Hamel Husain", "m": 14, "t": "Write five tests that plain code can mark."},
@@ -182,7 +194,7 @@ const $=i=>document.getElementById(i),yt=v=>'https://www.youtube.com/watch?v='+v
 const steps=[];
 G.forEach((s,i)=>{
   s.core.forEach(t=>steps.push({...t,k:'watch',s:i}));
-  steps.push({id:'build-'+(i+1),k:'build',n:'Build it',s:i},{id:'check-'+(i+1),k:'check',n:'Check yourself',s:i});
+  steps.push({id:'build-'+(s.zero?'py':i),k:'build',n:'Build it',s:i},{id:'check-'+(s.zero?'py':i),k:'check',n:'Check yourself',s:i});
 });
 let S={},cur=0,view='learn',msg='',touched=false;
 try{S=JSON.parse(localStorage.getItem(KEY)||'{}').s||{}}catch{}
@@ -192,21 +204,21 @@ function card(){
   const x=steps[cur],m=msg?`<p id="msg" role="status">${msg}</p>`:'';
   if(!x){$('card').innerHTML=m+`<p class="kind">All ${steps.length} steps done</p><h2>You finished the path</h2><p class="d">Pick your best project, polish it and show it to people. The optional topics are in All stages when you need them.</p>`;return}
   const s=G[x.s],mine=of(x.s),no=mine.indexOf(x)+1,d=ok(x);
-  const top=`<p class="kind">Stage ${x.s+1}, step ${no} of ${mine.length}</p>`;
+  const top=`<p class="kind">Stage ${x.s}, step ${no} of ${mine.length}</p>`;
   let b;
   if(x.k=='watch')b=`<h2>${x.n}</h2><p class="d">${x.d}</p><ol class="do"><li><div><h3>Watch</h3><p class="s">${x.near?'Closest video found: ':''}${x.ch}${len(x.m)}</p><a class="btn" href="${yt(x.v)}">Open the video</a>${x.more?` <a class="btn plain" href="${x.more}">Read more</a>`:''}${x.w?`<p class="warn">${x.w}</p>`:''}</div></li><li><div><h3>Try it</h3><p>${x.t}</p></div></li></ol>`;
   if(x.k=='build')b=`<h2>Build it</h2><p class="d">Now use what you learned in this stage. Make the smallest version that works, without the videos open.</p><ol class="do"><li><div><h3>Make this</h3>${s.build.map(p=>`<p>${p}</p>`).join('')}</div></li><li><div><h3>Stop when</h3><p>${s.done}</p></div></li></ol>`;
   if(x.k=='check')b=`<h2>Check yourself</h2><p class="d">Answer each question out loud, then open it to compare. If you miss one, go back to that step.</p>${s.qs.map(q=>`<details class="q"><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}`;
-  $('card').innerHTML=m+top+b+`<div class="act">${d?'<button class="btn main" id="go" type="button">Next step</button><button class="btn plain" id="undo" type="button">Mark as not done</button>':`<button class="btn main" id="go" type="button">Done, next step</button>`}${cur?'<button class="btn plain" id="back" type="button">Back</button>':''}</div>`;
+  $('card').innerHTML=m+top+b+`<div class="act">${d?'<button class="btn main" id="go" type="button">Next step</button><button class="btn plain" id="undo" type="button">Mark as not done</button>':`<button class="btn main" id="go" type="button">Done, next step</button>`}${cur?'<button class="btn plain" id="back" type="button">Back</button>':''}${s.zero&&!mine.every(ok)?'<button class="btn plain" id="skip" type="button">I know Python, skip this stage</button>':''}</div>`;
 }
 function side(){
   const i=steps[cur]?.s??G.length-1,s=G[i];
-  $('sn').textContent=`Stage ${i+1} of ${G.length}`;$('st').textContent=s.name;$('sw').textContent=s.why;
+  $('sn').textContent=`Stage ${i} of ${G.length-1}`;$('st').textContent=s.name;$('sw').textContent=s.why;
   $('path').innerHTML=of(i).map((x,j)=>`<li><button type="button" data-id="${x.id}" class="${ok(x)?'ok':''} ${x==steps[cur]?'on':''}"${x==steps[cur]?' aria-current="step"':''}><i>${ok(x)?'✓':j+1}</i><span>${x.n}</span></button></li>`).join('');
 }
 function list(){
   const open=[...document.querySelectorAll('.sg')].map(e=>e.open),fresh=!open.length,at=steps[cur]?.s;
-  $('sl').innerHTML=G.map((s,i)=>{const m=of(i),k=m.filter(ok).length,n=s.extra.reduce((a,g)=>a+g.items.length,0);return`<details class="sg ${k==m.length?'ok':''}"${(fresh?i==at:open[i])?' open':''}><summary><i class="n">${k==m.length?'✓':i+1}</i><b>${s.name}</b><span>${k} of ${m.length}</span></summary><div class="sb"><ol>${m.map((x,j)=>`<li><button type="button" data-id="${x.id}" class="${ok(x)?'ok':''}">${j+1}. ${x.n}${ok(x)?' ✓':''}</button></li>`).join('')}</ol>${n?`<details class="ex"><summary>${n} optional topic${n>1?'s':''}</summary>${s.extra.map(g=>`${g.name?`<h3>${g.name}</h3>`:''}${g.note?`<p class="nt">${g.note}</p>`:''}<ul>${g.items.map(t=>`<li><a href="${yt(t.v)}">${t.n}</a><br>${t.d}${t.w?`<p class="warn">${t.w}</p>`:''}</li>`).join('')}</ul>`).join('')}</details>`:''}</div></details>`}).join('');
+  $('sl').innerHTML=G.map((s,i)=>{const m=of(i),k=m.filter(ok).length,n=s.extra.reduce((a,g)=>a+g.items.length,0);return`<details class="sg ${k==m.length?'ok':''}"${(fresh?i==at:open[i])?' open':''}><summary><i class="n">${k==m.length?'✓':i}</i><b>${s.name}</b><span>${k} of ${m.length}</span></summary><div class="sb"><ol>${m.map((x,j)=>`<li><button type="button" data-id="${x.id}" class="${ok(x)?'ok':''}">${j+1}. ${x.n}${ok(x)?' ✓':''}</button></li>`).join('')}</ol>${n?`<details class="ex"><summary>${n} optional topic${n>1?'s':''}</summary>${s.extra.map(g=>`${g.name?`<h3>${g.name}</h3>`:''}${g.note?`<p class="nt">${g.note}</p>`:''}<ul>${g.items.map(t=>`<li><a href="${yt(t.v)}">${t.n}</a><br>${t.d}${t.w?`<p class="warn">${t.w}</p>`:''}</li>`).join('')}</ul>`).join('')}</details>`:''}</div></details>`}).join('');
 }
 function draw(){
   const k=steps.filter(ok).length;$('bar').style.width=100*k/steps.length+'%';$('count').textContent=`${k} of ${steps.length} steps done`;
@@ -224,7 +236,8 @@ document.addEventListener('click',e=>{
     const x=steps[cur],was=of(x.s).every(ok);if(!ok(x))mark(x,2);
     const full=!was&&of(x.s).every(ok);let n=cur+1;while(n<steps.length&&ok(steps[n]))n++;
     if(n==steps.length)n=first();
-    msg=full&&steps[n]?`Stage ${x.s+1} finished. Next: ${G[steps[n].s].name}.`:'';show(n)}
+    msg=full&&steps[n]?`Stage ${x.s} finished. Next: ${G[steps[n].s].name}.`:'';show(n)}
+  else if(b.id=='skip'){of(steps[cur].s).forEach(x=>ok(x)||mark(x,2));msg='Python stage skipped.';show(first())}
   else if(b.id=='undo'){mark(steps[cur],0);msg='';touched=true;draw()}
   else if(b.id=='back'){msg='';show(cur-1)}
   else if(b.id=='t-learn'){view='learn';draw()}
