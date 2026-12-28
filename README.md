@@ -13,7 +13,7 @@ Progress is stored in your own browser. There are no accounts and no tracking.
 
 ## How it is made
 
-One `index.html` file with plain HTML, CSS and JavaScript, and no build step. The lessons are the JSON block with `id="data"`. In each lesson, `n` is the name, `d` the explanation, `t` the task, `v` the YouTube video ID, `ch` the channel and `m` the length in minutes.
+One `index.html` file with plain HTML, CSS and JavaScript, and no build step. The lessons are the JSON block with `id="data"`. In each lesson, `n` is the name, `d` the explanation, `t` the task, `v` the YouTube video ID (with a start time if needed), `ch` the channel, `m` the length in minutes and `y` the year. Some lessons also have a warning (`w`) or a note about older code (`o`).
 
 To run it, open `index.html` in a browser.
 
