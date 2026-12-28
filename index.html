@@ -1,284 +1,236 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Build-first AI engineer path</title>
-<meta name="description" content="A free, project-led path into AI engineering: 12 stops, 81 short lessons with a video each, and one thing to build at every stop.">
+<meta name="description" content="A free, project-led path into AI engineering: one step at a time, with a video and something to try in every step.">
 <meta property="og:title" content="Build-first AI engineer path">
-<meta property="og:description" content="12 stops, 81 lessons with a video each, and one thing to build at every stop. Track your progress for free.">
+<meta property="og:description" content="One step at a time, with a video and something to try in every step.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rocketman6196-create.github.io/ai-engineer-roadmap/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2300463c'/%3E%3Cpath d='M-2 22H10C18 22 14 10 22 10H34' fill='none' stroke='%23e6f5c8' stroke-width='4'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ff6f59'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a17);--ink:light-dark(#10211d,#e9f2ee);--soft:light-dark(#50635d,#a3b8b1);--line:light-dark(#d5dfdb,#27403a);--field:light-dark(#e6f5c8,#1c3a2f);--deep:#00463c;--road:#0b5f52;--lime:#e6f5c8;--hot:light-dark(#c23a2b,#ff8d7d);--coral:#ff6f59;--go:light-dark(#00463c,#cfe89a);--goink:light-dark(#fff,#0b1a17)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a17);--ink:light-dark(#10211d,#e9f2ee);--soft:light-dark(#50635d,#a3b8b1);--line:light-dark(#d5dfdb,#27403a);--field:light-dark(#e6f5c8,#1c3a2f);--go:light-dark(#00463c,#cfe89a);--goink:light-dark(#fff,#0b1a17);--hot:light-dark(#b03123,#ff8d7d);--coral:#ff6f59}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
-p{margin:0}a{color:inherit}button,input{font:inherit;color:inherit}
-.band{padding-inline:max(5vw,16px)}.in{max-width:1240px;margin-inline:auto}
-:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}p{margin:0}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+.band{padding-inline:max(5vw,16px)}.in{max-width:1080px;margin-inline:auto}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
-
 <style>
-header{background:var(--deep);color:#fff;padding-block:clamp(24px,3.5vw,48px) 28px}
-.top{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:end;justify-content:space-between}
-h1{font-size:clamp(34px,5vw,52px);font-weight:700}
-.top p{max-width:52ch;color:#d3e6df;margin-top:10px}
-.count{font:700 clamp(34px,5vw,52px)/1 "Inter Tight",Inter,sans-serif;color:var(--lime)}
-.count small{display:block;font:400 15px/1.4 Inter,sans-serif;color:#d3e6df;margin-top:6px}
-#map{position:relative;margin-top:26px}
-#map svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-#map a{position:absolute;width:var(--w);transform:translateX(-50%);text-align:center;text-decoration:none;font-size:14px;line-height:1.25;font-weight:500;padding-top:62px;color:#fff;border-radius:12px}
-#map a span{display:block;color:#b9d5cc;font-weight:400;font-size:13px}
-#map a:hover b{text-decoration:underline}#map a b{font-weight:600}
-.next{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 28px;align-items:center;margin-top:22px;padding-top:20px;border-top:1px solid #2b6f63}
-.next h2{font-size:22px;margin:2px 0 4px}.next p{color:#d3e6df;max-width:68ch}.next .lab{color:var(--lime);font-size:14px}
-.next div:last-child{display:flex;gap:10px;flex-wrap:wrap}
-.big{min-height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--coral);color:#2a0803;font-weight:600;cursor:pointer}
-.big.alt{background:none;color:#fff;border:1.5px solid #6fa89b;display:inline-flex;align-items:center;text-decoration:none}
-@media(max-width:640px){.next{grid-template-columns:minmax(0,1fr)}}
+header{background:#00463c;color:#fff;padding-block:22px 0}
+header .in{display:grid;gap:14px}h1{font-size:clamp(24px,3.4vw,32px)}
+.prog{display:flex;gap:14px;align-items:center;font-size:15px;color:#d3e6df}
+.bar{flex:1;height:12px;border-radius:9px;background:#0b5f52;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#e6f5c8;border-radius:9px;transition:width .3s}
+nav{display:flex;gap:6px}nav button{min-height:46px;padding:0 20px;border:0;border-radius:12px 12px 0 0;background:none;color:#d3e6df;font-weight:500}
+nav button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:600}
 </style>
-<header class="band"><div class="in">
-<div class="top"><div><h1>Build-first AI engineer path</h1><p>Twelve stops, and one thing to build at each. Tap a stop to jump to it, watch a lesson, then mark it done.</p></div>
-<div class="count"><span id="n">0</span><small id="nsub">lessons done</small></div></div>
-<nav id="map" aria-label="Stops on the path"></nav>
-<div class="next"><div><p class="lab" id="nlab">Next on the core path</p><h2 id="nname"></h2><p id="ndesc"></p></div><div><button class="big" id="nbtn" type="button">Start this</button><a class="big alt" id="nres" href="#stop-1">Watch</a></div></div>
-</div></header>
-
+<header class="band"><div class="in"><h1>Build-first AI engineer path</h1>
+<div class="prog"><span class="bar"><i id="bar"></i></span><span id="count"></span></div>
+<nav aria-label="Views"><button id="t-learn" type="button" aria-pressed="true">Learn</button><button id="t-all" type="button" aria-pressed="false">All stages</button></nav></div></header>
 <style>
-#bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
-#bar .in{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
-#q{flex:1 1 200px;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);font-size:16px}
-.seg{display:flex;gap:4px;overflow-x:auto}
-.seg button{flex:none;min-height:44px;padding:0 15px;border:0;border-radius:999px;background:none;cursor:pointer;font-size:15px;color:var(--soft)}
-.seg button[aria-pressed=true]{background:var(--go);color:var(--goink);font-weight:600}
-@media(max-width:700px){#bar{padding-block:8px}#q{flex-basis:100%}.seg button{padding:0 12px}}
-.pace{background:var(--field);padding-block:22px}
-.pace .in{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
-.pace label{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.pace input{accent-color:var(--go);width:min(240px,60vw);height:44px}
-.pace strong{font:700 22px/1.2 "Inter Tight",Inter,sans-serif}
+main{padding-block:28px 56px}
+#learn{display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px 56px;align-items:start}
+.stage p{color:var(--soft);font-size:15px}.stage h2{font-size:22px;margin:2px 0 6px}
+#path{list-style:none;margin:18px 0 0;padding:0}#path li{position:relative}
+#path li+li::before{content:"";position:absolute;left:17px;top:-9px;height:18px;border-left:3px solid var(--line)}
+#path button{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center;width:100%;min-height:48px;padding:3px 8px 3px 0;border:0;background:none;text-align:left;font-size:15px;line-height:1.3;border-radius:20px 10px 10px 20px;color:var(--soft)}
+#path i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:2px solid var(--line);background:var(--bg);font-style:normal;font-weight:600;font-size:14px;position:relative;z-index:1}
+#path .ok i{background:var(--go);border-color:var(--go);color:var(--goink)}
+#path .on{color:var(--ink);font-weight:600;background:var(--field)}#path .on i{background:var(--coral);border-color:var(--coral);color:#2a0803}
+#msg{background:var(--field);border-radius:12px;padding:12px 16px;margin-bottom:18px;font-weight:500}
+.kind{color:var(--soft);font-size:15px}#card h2{font-size:clamp(30px,4.6vw,44px);margin:6px 0 12px}#card .d{font-size:19px;max-width:56ch}
+.do{list-style:none;margin:26px 0 0;padding:0;counter-reset:n;max-width:660px}
+.do>li{counter-increment:n;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:18px 0;border-top:1px solid var(--line)}
+.do>li::before{content:counter(n);font:700 26px/1.2 "Inter Tight",Inter,sans-serif;color:var(--go)}
+.do h3{font-size:18px;margin:4px 0 5px}.do p+p{margin-top:8px}.do .s{color:var(--soft);font-size:15px}.warn{color:var(--hot);font-weight:500;margin-top:8px!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;border:2px solid var(--go);background:none;color:var(--go);font-weight:600;text-decoration:none;margin-top:8px}
+.btn.main{background:var(--go);color:var(--goink)}.btn.plain{border-color:transparent;color:var(--soft);padding:0 14px}
+.act{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);max-width:660px}
+details.q{border-top:1px solid var(--line);max-width:660px}details.q:first-of-type{margin-top:22px}details.q summary{padding:15px 0;font-weight:600;cursor:pointer}details.q p{padding:0 0 16px;color:var(--soft)}
+@media(max-width:820px){#learn{grid-template-columns:minmax(0,1fr)}#card{order:-1}.stage{border-top:1px solid var(--line);padding-top:22px}}
+@media(max-width:480px){.act .main{width:100%}.do>li{grid-template-columns:26px minmax(0,1fr);gap:10px}}
 </style>
-<div id="bar" class="band"><div class="in">
-<input id="q" type="search" placeholder="Search lessons, e.g. agent" aria-label="Search lessons" autocomplete="off">
-<div class="seg" id="seg" role="group" aria-label="Show"></div></div></div>
-<section class="pace band"><div class="in"><label for="pace">My pace <input id="pace" type="range" min="1" max="25" value="6"><span id="pv">6 lessons a week</span></label><p id="fin"></p></div></section>
-
+<main class="band"><div class="in" id="learn"><section class="stage" aria-label="Steps in this stage"><p id="sn"></p><h2 id="st"></h2><p id="sw"></p><ol id="path"></ol></section><article id="card" tabindex="-1" style="outline:none"></article></div>
 <style>
-.watch{padding-block:40px 30px}.watch h2{font-size:clamp(26px,3vw,34px)}.watch .in>p{color:var(--soft);margin-top:8px;max-width:70ch}
-#six{margin:20px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-#six li{display:block;padding:0;border:0}
-.v{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;text-decoration:none;color:var(--ink)}
-.v::before{content:"";width:44px;height:32px;border-radius:9px;background:conic-gradient(from 0deg,var(--coral) 0 0);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 32'%3E%3Cpath fill-rule='evenodd' d='M0 0H44V32H0ZM17 8V24L31 16Z'/%3E%3C/svg%3E") center/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 32'%3E%3Cpath fill-rule='evenodd' d='M0 0H44V32H0ZM17 8V24L31 16Z'/%3E%3C/svg%3E") center/100% 100%}
-.v b{display:block;font-weight:600;line-height:1.3}.v small{display:block;font-size:14px;color:var(--soft);margin-top:3px;line-height:1.4}.v:hover b{text-decoration:underline}
-#six .v{height:100%;background:var(--field);border-radius:14px;padding:16px}
-.best{margin-top:20px}.best h3{font-size:16px;margin-bottom:10px}.best .v{padding:7px 0;font-size:15px}
-li a+a{margin-left:16px}
-@media(max-width:960px){#six{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#six{grid-template-columns:minmax(0,1fr)}}
+#all>p{color:var(--soft);max-width:62ch;margin-bottom:18px}
+.sg{border-top:1px solid var(--line)}.sg:last-child{border-bottom:1px solid var(--line)}
+.sg>summary{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:64px;padding:8px 0;cursor:pointer;list-style:none}.sg>summary::-webkit-details-marker{display:none}
+.sg>summary b{font:700 20px/1.2 "Inter Tight",Inter,sans-serif}.sg>summary span{color:var(--soft);font-size:15px;white-space:nowrap}
+.sg i.n{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);font-style:normal;font-weight:700}.sg.ok i.n{background:var(--go);border-color:var(--go);color:var(--goink)}
+.sb{padding:2px 0 24px 54px}.sb ol{margin:0;padding:0;list-style:none}.sb ol button{border:0;background:none;padding:9px 0;min-height:44px;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}.sb ol button:hover{text-decoration-color:currentColor}.sb ol .ok{color:var(--soft)}
+.ex{margin-top:14px;background:var(--field);border-radius:14px;padding:4px 18px}.ex summary{padding:12px 0;font-weight:600;cursor:pointer}.ex h3{font-size:17px;margin-top:10px}.ex .nt{font-size:15px;color:var(--soft)}
+.ex ul{margin:6px 0 16px;padding:0;list-style:none;font-size:16px}.ex li{padding:7px 0}.ex li a{font-weight:600}.ex .warn{font-size:15px}
+@media(max-width:560px){.sb{padding-left:0}}
+footer{border-top:1px solid var(--line);color:var(--soft);padding-block:22px 34px;font-size:14px}footer p{max-width:78ch;margin-bottom:6px}
 </style>
-<section class="watch band"><div class="in"><h2>Watch these six first</h2><p>In this order they take about two and a half hours, and you will know enough to start building.</p><ol id="six"></ol></div></section>
-
-<style>
-main{padding-block:12px 40px}
-.st{padding-block:44px 8px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px 56px}
-.st+.st{border-top:1px solid var(--line)}
-.st aside{align-self:start}.st h2{font-size:clamp(26px,3vw,34px)}
-.st>ul{margin:0}.st aside p{margin-top:10px;color:var(--soft)}
-.st aside .res{display:inline-block;margin-top:10px;font-size:15px;color:var(--ink)}
-.meter{height:8px;border-radius:9px;background:var(--line);margin-top:16px;overflow:hidden}.meter i{display:block;height:100%;background:var(--go);border-radius:9px;transition:width .25s}
-.st aside .mt{font-size:14px;margin-top:6px}
-.build{margin-top:18px;background:var(--field);border-radius:14px;padding:14px 16px}
-.st aside .build p{margin-top:3px;color:var(--ink);font-size:15px}.build h3{font-size:16px}
-.grp{margin-bottom:26px}.grp h3{font-size:19px}.grp>p{color:var(--soft);font-size:15px;margin-top:3px}
-ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
-li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px;padding:10px 0;border-top:1px solid var(--line)}
-.tk{width:44px;height:44px;margin-left:-8px;border:0;background:none;cursor:pointer;padding:9px;border-radius:50%}
-.tk svg{display:block;width:26px;height:26px}
-.tk circle{fill:none;stroke:var(--soft);stroke-width:2}.tk path{display:none}
-[data-s="1"] .tk circle{stroke:var(--coral)}[data-s="1"] .half{display:block;fill:var(--coral)}
-[data-s="2"] .tk circle{fill:var(--go);stroke:var(--go)}[data-s="2"] .chk{display:block;fill:none;stroke:var(--goink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-li .t{font-weight:600;padding-top:9px}li .t em{font:500 13px Inter,sans-serif;background:var(--field);border-radius:6px;padding:2px 7px;margin-left:6px;white-space:nowrap}
-li p{font-size:15px;line-height:1.45;color:var(--soft)}li a{font-size:14px;display:inline-block;padding:5px 0}
-li .warn{color:var(--hot);font-weight:500}[data-s="2"] .t{color:var(--soft)}
-#none{padding:60px 0;text-align:center;color:var(--soft)}[hidden]{display:none!important}
-@media(max-width:900px){.st{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:620px){ul{grid-template-columns:minmax(0,1fr)}}
-@media(min-width:901px){.st aside{position:sticky;top:88px}}
-footer{background:var(--deep);color:#d3e6df;padding-block:32px;font-size:15px}footer p{max-width:76ch;margin-bottom:10px}footer a{color:var(--lime)}
-</style>
-<main class="band"><div class="in" id="stages"></div><div class="in" id="none" hidden>No lessons match. Clear the search or choose All.</div></main>
-<footer class="band"><div class="in"><p id="save">Your progress is saved in this browser only. Nothing is sent anywhere.</p>
-<p>Lessons, explanations and projects were written with Claude. The videos belong to their creators. They were picked by title, creator, view count and date, and were found on YouTube on 28 December 2026.</p>
-<p>AI tools change quickly, so check the official documentation before you rely on a detail. For a much wider list of topics, see <a href="https://roadmap.sh/ai-engineer">roadmap.sh's AI engineer roadmap</a>.</p></div></footer>
-
-<script type="text/plain" id="data">
-# Get your bearings | Bearings | Learn what the job is and how a language model works, so nothing later feels like magic. | Explain to a friend, in one page, what happens between a question and a chatbot's answer.
-*What an AI engineer does | Builds products on top of models that already exist, and is judged by whether the product works. | gT1SiZttBDE | 365 Data Science | 6
-A day in the job | Expect less model training than you might think, and more plumbing, testing and meetings. | oyzxP7t8i0Y | Danial | 9
-*How a language model works | It predicts the next piece of text, over and over. Everything else builds on that. | LPZh9BOjkQs | 3Blue1Brown | 8
-*Language models without the maths | Where the knowledge comes from, why models make things up, and what they can't do. | zjkBMFhNj_g | Andrej Karpathy | 60
-How a model is trained | Raw text first, then examples, then feedback. Each step shapes how it behaves. | MJxwtLtNyF8 | Lex Clips | 15
-The full story of a chatbot | One long, careful walk from internet text to a working assistant. | 7xTGNNLPyMI | Andrej Karpathy | 211
-The whole field in one sitting | A fast survey, useful for spotting what you don't know yet. | JV3pL1_mn2M | Marina Wyss | 76
-
-# Make your first call | First call | Get a model answering from your own code. Pick one provider and stay with it for now. | A command-line chat that remembers the conversation and prints the cost of each reply.
-*What happens when a model answers | Your words become tokens, and you pay for the ones going in and the ones coming out. | 615-yWyS1n0 | IBM Technology | 8
-*Call Claude from Python | An API key, a list of messages and one function call. | oH00h-zpfTE | United Top Tech | 7
-Call OpenAI from Python | The same idea with another provider. Notice how little changes. | 0pGxoubWI6s | Dave Ebbelaar | 30
-Call Gemini from Python | A third option, handy if you already use Google's tools. | qfWpPEgea2A | Patrick Loeber | 12
-*Turn randomness up and down | Low temperature for facts and code, higher for ideas. | MkaazQttbpc | Gary Explains | 15
-*Stream words as they arrive | People wait more happily when they can see progress. | xTTtqwGWemw | Irtiza Hafiz | 11
-One client for many providers | A thin layer lets you swap models without rewriting your app. | WyW4Ifu4rSo | Data Science Basics | 43
-
-# Get output you can trust | Reliable output | A clever answer is no use if your code can't read it. Learn to ask precisely and check the shape of the reply. | Turn 20 messy emails into clean JSON, and count how many come out right.
-*Improve one prompt step by step | Change one thing, run it again, keep what helps. | ysPbXH0LpIE | Anthropic | 25
-*The parts of a good prompt | Task, background, examples, tone and the format you want back. | jC4v5AS4RIM | Jeff Su | 8
-A prompting course, condensed | A wider set of techniques to dip into when you get stuck. | p09yRj47kNM | Tina Huang | 20
-How practitioners think about prompts | A conversation between people who write prompts for a living. | T9aRN5JkmL8 | Anthropic | 77
-*Answers your code can parse | Give the model a schema, and reject anything that doesn't fit. | fuMKrKlaku4 | Dave Ebbelaar | 25
-Validate and retry | When a reply breaks the rules, send the error back and ask again. | VllkW63LWbY | NeuralNine | 30
-*Watch what fills the window | Too much, too old or contradictory context makes good models look bad. | BwXremQ-i6I | IBM Technology | 10
-
-# Choose and run models | Models | The biggest model is rarely the right default. Learn to compare, and to run small ones for free. | Run the same 20 questions through one hosted and one local model, and chart quality, speed and cost.
-*Large, small or specialised | Match the model to the job, not to the headlines. | AVQzG2MY858 | IBM Technology | 14
-Today's models side by side | Names change every few months. Learn the families, not the version numbers. | --8pJvYNcX4 | Tina Huang | 20
-Pick a Claude model | One family, several sizes, very different prices. | tRi9g3urhyE | Eliot Prince | 19
-*Find open models | Hugging Face is where most of them are shared. Always read the licence. | 3kRB2TXewus | Angel Poon | 8
-Use a model in three lines | Ready-made pipelines for common jobs such as summarising. Older video, same idea. | QEaBAZQCtwE | AssemblyAI | 15
-Open models without a GPU | Let someone else host them and pay per call. | oxwsizy1Spw | Hugging Face | 19
-*Run models on your own PC | Private, free after the download, and good for experiments. | GWB9ApTPTv4 | freeCodeCamp.org | 177
-Gemma at home | Google's small open models on an ordinary computer. | 7LEvSOiTWZk | Teacher's Tech | 12
-Qwen at home | Another small family worth testing against Gemma. | pwrJ4kiqk-Q | Caleb Writes Code | 6
-Serve a model to many users | A proper inference server shares one GPU between requests. | OuBxnfPA15g | IBM Developer | 11
-
-# Search by meaning | Meaning search | Find things that mean the same, even when the words are different. | Search your own notes by meaning, and list five questions where keyword search does better.
-*Embeddings and vector databases | Turn text into numbers, store them, then look for near neighbours. | ySus5ZS0b94 | Adrian Twarog | 19
-*Measure how close two meanings are | Cosine similarity compares direction and ignores length. | e9U0QAFbfLI | StatQuest | 10
-*Keep search fast at scale | Checking every vector is slow, so indexes accept a tiny loss of accuracy. | 77QH0Y2PYKg | DataMListic | 8
-*Choose an embedding model | Compare on your own data. Changing later means re-embedding everything. | djp4205tHGU | Weaviate | 4
-Make embeddings for free | A small open library that runs on a laptop. | Ey81KfQ3PQU | James Briggs | 6
-Build a book recommender | A complete project that uses similarity for something other than search. | Q7mS1VHm3Yw | freeCodeCamp.org | 135
-Vectors beside your existing data | Often your current database can do this, and you don't need a new one. | DUxUW0Kg7JM | MongoDB | 3
-
-# Answer from documents | Documents | Give a model your files so that it answers from them and shows where it looked. | A bot for one long PDF that quotes the page, and admits when the answer isn't there.
-*Retrieval in fifty lines | Write it plainly once, before you try a framework. | f9uAG3AQGWM | Tech With Tim | 27
-*Split documents well | Cut where the meaning breaks, and keep the headings attached. | pIGRwMjhMaQ | Mervin Praison | 14
-*Find the right passage | Combine exact words with meaning. Each catches what the other misses. | r0Dciuq0knU | IBM Technology | 8
-Re-rank the results | Fetch many quickly, then sort the best few carefully. | K1F8BIgcoNk | Hindsight AI | 14
-Filter before you search | Use dates, owners and types to shrink the pile. | lnm0PMi-4mE | Nate Herk | 15
-*Compare the approaches | There are many variations. Add one only when a test shows you need it. | tLMViADvSNE | Cole Medin | 13
-Check the answers | Separate two failures: finding the wrong text, and misreading the right text. | 7_LTU0LA374 | Logical Lenses | 12
-Go deep on retrieval | A long course for when this becomes your main work. | sVcwVQRHIc8 | freeCodeCamp.org | 153
-
-# Build an agent | Agents | Let the model choose the next step, inside limits that you set. | An agent with three tools, a step limit and a log you can read afterwards.
-*Keep agents simple | If a fixed sequence of steps would do, use that. | D7_ipDqhtwk | AI Engineer | 15
-*Give the model tools | You describe a function, the model asks for it, and your code decides whether to run it. | h8gMhXYAv1k | IBM Technology | 5
-*Think, act, look, repeat | The loop at the heart of nearly every agent. | vFdIrZyKEwQ | Akshay Pachaar | 6
-*Watch one built from nothing | A live build shows how small the core really is. | xzXdLRUyjUg | AI Engineer | 19
-Try an agent framework | Google's kit is one example. Compare it with what you wrote by hand. | 44C8u0CDtSo | Google for Developers | 19
-One agent or several | Splitting the work helps when the parts are truly separate. | sAm8aGH3hPw | Mason Anderson | 7
-Teach reusable skills | Package know-how as files the agent opens only when needed. | CEvIs9y1uog | AI Engineer | 16
-
-# Connect it to everything | Connections | The Model Context Protocol (MCP) lets one integration work in many AI apps. | An MCP server for something you use every week.
-*Build a server in Python | Turn your own functions into tools that any compatible app can call. | DosHnyq78xY | freeCodeCamp.org | 73
-*Know who talks to whom | The app is the host, it holds clients, and each client talks to one server. | 7KlapF6BfNU | Learn with Manoj | 7
-Tools, resources or prompts | Three things a server can offer, each controlled by someone different. | XXh-lrWTMeQ | J-HAYER | 19
-Local or remote | Run it beside the app, or host it and add sign-in. | zo0NayrbzvY | Ryan Banze | 5
-Do the full workshop | A long session on building agents around the protocol. | kQmXtrmQ5Zg | AI Engineer | 104
-
-# Prove it works | Evals | A demo works once. A product works on the cases you wrote down. | Thirty saved test cases that run every time you change a prompt.
-*Learn how evals work | Test cases, graders and pass rates, explained quickly. | 3rlYBCDK0K4 | Hamel Husain | 14
-*Read your failures first | Look at real mistakes before you choose anything to measure. | BsWxPI9UM4c | Lenny's Podcast | 107
-*Avoid the usual mistakes | Generic scores feel scientific and often tell you nothing. | GL0XhAj5LPE | Hamel Husain | 28
-From logs to judges | Record each step, sort the errors, then let a model grade at scale. | WlCz8NFnyM4 | Prompt Engineering | 21
-Pick your measures | Choose numbers a user would care about. | 6eOcgYP5D4Q | Evidently AI | 5
-
-# Defend it | Defence | Assume someone will try to break it, and that some text it reads will be hostile. | Attack one of your projects with 15 nasty inputs, then fix what gets through.
-*See the main weakness | Models can't reliably tell your instructions from someone else's text. | rAEqP9VEhe8 | Computerphile | 12
-*Protect agents from hidden instructions | Limit what the agent may do, not only what it may read. | 5ZA1lTxTH3c | IBM Technology | 10
-*Add guardrails | Check what goes in and what comes out with ordinary code. | 9Ek2cvIHq1c | Applied with AI | 11
-Attack it yourself | Red teaming means finding the holes before others do. | -OUmHDuaPPA | AI Lingua | 13
-Look for unfair results | Test the same request with different names, places and languages. | gV0_raKR2UQ | CrashCourse | 11
-Lock down your endpoints | Rate limits and input checks still matter as much as ever. | nj5anWY7_6Q | ByteGrad | 14
-
-# See, hear and speak | Senses | Work with pictures and sound. Take only what your product needs. | Photograph a receipt and have the app read the total aloud.
-*What multimodal means | One model handling text, pictures and sound together. | J51oZYcNvP8 | IBM Technology | 9
-How models read images | Pictures are cut into patches and treated much like words. | lOD_EE96jhM | IBM Technology | 10
-*Turn speech into text | Good transcription now runs on a normal computer. | HbY51mVKrcE | Rob Mulla | 5
-Turn text into speech | Generate a voice locally. Never copy a real person's without permission. | EyzRixV8s54 | Hussain Mustafa | 11
-Build a voice assistant | Listening, thinking and speaking joined together. | DNWLIAK4BUY | Tech With Tim | 33
-Generate images from code | Useful for drafts and product pictures. Check the usage terms. | w0NESboJIn8 | United Top Tech | 17
-
-# Ship it | Shipping | Finished and used by ten people beats perfect and unseen. | Put one project online, give it to five people, and write down what confused them.
-*Work well with a coding agent | Plan first, keep changes small, and review every line. | gv0WHhKelSE | Anthropic | 26
-Try another coding tool | Google's Antigravity is one choice. Pick the one you review best in. | nTOVIGsqCuY | Google Antigravity | 14
-*Talk to users | Ask about their problem and their last attempt, not about your idea. | z1iF1c8w5Lg | Y Combinator | 18
-*Watch it in production | Track cost, speed, errors and the answers people disliked. | 5yXLZTIqBsU | LangChain | 43
-Limit each user | One person, or one bug, should not be able to spend your whole budget. | jOc8klqDLmE | Shweta Lodha | 10
-Get your first customers | Start by contacting people one at a time. | hyYCn_kAngI | Y Combinator | 23
+<div class="in" id="all" hidden><p>Go through the stages in order. Open one to see its steps. Optional topics are extras, so you can ignore them until a project needs one.</p><div id="sl"></div></div></main>
+<footer class="band"><div class="in"><p id="save">Your progress is saved in this browser.</p><p>Nothing is sent anywhere. Written with Claude. Videos belong to their creators and were picked by title, creator, view count and date on 28 December 2026. AI tools change quickly, so check the official documentation too.</p><p>For a much wider list of topics, see <a href="https://roadmap.sh/ai-engineer">roadmap.sh's AI engineer roadmap</a>.</p></div></footer>
+<script type="application/json" id="data">
+[
+{"name": "Get your bearings", "why": "Learn what the job is and how a language model works, so nothing later feels like magic.", "build": ["Explain to a friend, in one page, what happens between a question and a chatbot's answer."], "done": "Your friend can explain it back to you.", "qs": [["What is the difference between training and inference?", "Training sets the model's weights once, at great cost. Inference runs the finished model to get an answer, every time you call it."], ["How is an AI engineer's work different from an ML engineer's?", "An ML engineer trains and tunes models. An AI engineer builds products around models that already exist."], ["Why must you review code that an AI tool wrote?", "It can look right and still be wrong, insecure or solve a different problem. You are responsible for what you ship."]], 
+ "core": [
+  {"id": "what-an-ai-engineer-does", "n": "What an AI engineer does", "d": "Builds products on top of models that already exist, and is judged by whether the product works.", "v": "gT1SiZttBDE", "ch": "365 Data Science", "m": 6, "t": "Write one sentence about a product you would like to build."},
+  {"id": "how-a-language-model-works", "n": "How a language model works", "d": "It predicts the next piece of text, over and over. Everything else builds on that.", "v": "LPZh9BOjkQs", "ch": "3Blue1Brown", "m": 8, "t": "Ask a chatbot to finish the same sentence five times, and notice what changes."},
+  {"id": "language-models-without-the-maths", "n": "Language models without the maths", "d": "Where the knowledge comes from, why models make things up, and what they can't do.", "v": "zjkBMFhNj_g", "ch": "Andrej Karpathy", "m": 60, "t": "Write down one thing these models are bad at, and why."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "a-day-in-the-job", "n": "A day in the job", "d": "Expect less model training than you might think, and more plumbing, testing and meetings.", "v": "oyzxP7t8i0Y", "ch": "Danial", "m": 9},
+  {"id": "how-a-model-is-trained", "n": "How a model is trained", "d": "Raw text first, then examples, then feedback. Each step shapes how it behaves.", "v": "MJxwtLtNyF8", "ch": "Lex Clips", "m": 15},
+  {"id": "the-full-story-of-a-chatbot", "n": "The full story of a chatbot", "d": "One long, careful walk from internet text to a working assistant.", "v": "7xTGNNLPyMI", "ch": "Andrej Karpathy", "m": 211},
+  {"id": "the-whole-field-in-one-sitting", "n": "The whole field in one sitting", "d": "A fast survey, useful for spotting what you don't know yet.", "v": "JV3pL1_mn2M", "ch": "Marina Wyss", "m": 76}]}]},
+{"name": "Make your first call", "why": "Get a model answering from your own code. Pick one provider and stay with it for now.", "build": ["A command-line chat that remembers the conversation and prints the cost of each reply."], "done": "It remembers the last few messages and shows the cost of each reply.", "qs": [["Why are you billed for tokens and not words?", "Models read and write tokens, which are pieces of words. Both the input and the output are counted in them."], ["You need the same answer nearly every time. What do you change?", "Lower the temperature. Even at zero, small differences can still appear."], ["What happens when a chat grows past the context window?", "Something has to be dropped or summarised, or the request fails. The model cannot use what it is not sent."]], 
+ "core": [
+  {"id": "what-happens-when-a-model-answers", "n": "What happens when a model answers", "d": "Your words become tokens, and you pay for the ones going in and the ones coming out.", "v": "615-yWyS1n0", "ch": "IBM Technology", "m": 8, "t": "Paste a paragraph into an online tokenizer. Guess the count first."},
+  {"id": "call-claude-from-python", "n": "Call Claude from Python", "d": "An API key, a list of messages and one function call.", "v": "oH00h-zpfTE", "ch": "United Top Tech", "m": 7, "t": "Send one message from your own code and print the reply."},
+  {"id": "turn-randomness-up-and-down", "n": "Turn randomness up and down", "d": "Low temperature for facts and code, higher for ideas.", "v": "MkaazQttbpc", "ch": "Gary Explains", "m": 15, "t": "Run one prompt three times on a low temperature, then three times on a high one."},
+  {"id": "stream-words-as-they-arrive", "n": "Stream words as they arrive", "d": "People wait more happily when they can see progress.", "v": "xTTtqwGWemw", "ch": "Irtiza Hafiz", "m": 11, "t": "Print a reply piece by piece instead of all at once."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "call-openai-from-python", "n": "Call OpenAI from Python", "d": "The same idea with another provider. Notice how little changes.", "v": "0pGxoubWI6s", "ch": "Dave Ebbelaar", "m": 30},
+  {"id": "call-gemini-from-python", "n": "Call Gemini from Python", "d": "A third option, handy if you already use Google's tools.", "v": "qfWpPEgea2A", "ch": "Patrick Loeber", "m": 12},
+  {"id": "one-client-for-many-providers", "n": "One client for many providers", "d": "A thin layer lets you swap models without rewriting your app.", "v": "WyW4Ifu4rSo", "ch": "Data Science Basics", "m": 43}]}]},
+{"name": "Get output you can trust", "why": "A clever answer is no use if your code can't read it. Learn to ask precisely and check the shape of the reply.", "build": ["Turn 20 messy emails into clean JSON, and count how many come out right."], "done": "You know exactly how many of the 20 came out right.", "qs": [["When is few-shot better than zero-shot?", "When the task has a pattern or format that is easier to show than to describe."], ["In function calling, who runs the function?", "Your code. The model only asks for it by name and supplies the arguments."], ["What must stay the same for prompt caching to help?", "The opening of the prompt. Put fixed instructions first and the changing part last."]], 
+ "core": [
+  {"id": "improve-one-prompt-step-by-step", "n": "Improve one prompt step by step", "d": "Change one thing, run it again, keep what helps.", "v": "ysPbXH0LpIE", "ch": "Anthropic", "m": 25, "t": "Take a weak prompt and improve it three times. Keep every version."},
+  {"id": "the-parts-of-a-good-prompt", "n": "The parts of a good prompt", "d": "Task, background, examples, tone and the format you want back.", "v": "jC4v5AS4RIM", "ch": "Jeff Su", "m": 8, "t": "Label the parts of your prompt, and add the one that is missing."},
+  {"id": "answers-your-code-can-parse", "n": "Answers your code can parse", "d": "Give the model a schema, and reject anything that doesn't fit.", "v": "fuMKrKlaku4", "ch": "Dave Ebbelaar", "m": 25, "t": "Get the model to return a name, a date and an amount as JSON."},
+  {"id": "watch-what-fills-the-window", "n": "Watch what fills the window", "d": "Too much, too old or contradictory context makes good models look bad.", "v": "BwXremQ-i6I", "ch": "IBM Technology", "m": 10, "t": "Remove half of the background from a prompt. Does the answer get worse?"}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "a-prompting-course-condensed", "n": "A prompting course, condensed", "d": "A wider set of techniques to dip into when you get stuck.", "v": "p09yRj47kNM", "ch": "Tina Huang", "m": 20},
+  {"id": "how-practitioners-think-about-prompts", "n": "How practitioners think about prompts", "d": "A conversation between people who write prompts for a living.", "v": "T9aRN5JkmL8", "ch": "Anthropic", "m": 77},
+  {"id": "validate-and-retry", "n": "Validate and retry", "d": "When a reply breaks the rules, send the error back and ask again.", "v": "VllkW63LWbY", "ch": "NeuralNine", "m": 30}]}]},
+{"name": "Choose and run models", "why": "The biggest model is rarely the right default. Learn to compare, and to run small ones for free.", "build": ["Run the same 20 questions through one hosted and one local model, and chart quality, speed and cost."], "done": "You can say which model you would use, and why.", "qs": [["Give one reason to choose an open model and one to choose a closed one.", "Open gives you control and can keep data on your own machine. Closed usually means less setup and strong quality straight away."], ["Why does an OpenAI-compatible API matter?", "You can often switch provider by changing the address, the key and the model name, not your code."], ["Why test on your own prompts and not just read benchmarks?", "Benchmarks measure other people's tasks. Yours may behave quite differently."]], 
+ "core": [
+  {"id": "large-small-or-specialised", "n": "Large, small or specialised", "d": "Match the model to the job, not to the headlines.", "v": "AVQzG2MY858", "ch": "IBM Technology", "m": 14, "t": "Give a small and a large model the same task, and compare them."},
+  {"id": "find-open-models", "n": "Find open models", "d": "Hugging Face is where most of them are shared. Always read the licence.", "v": "3kRB2TXewus", "ch": "Angel Poon", "m": 8, "t": "Open one model's page and find its size and its licence."},
+  {"id": "run-models-on-your-own-pc", "n": "Run models on your own PC", "d": "Private, free after the download, and good for experiments.", "v": "GWB9ApTPTv4", "ch": "freeCodeCamp.org", "m": 177, "t": "Install Ollama, run a small model and ask it three questions."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "today-s-models-side-by-side", "n": "Today's models side by side", "d": "Names change every few months. Learn the families, not the version numbers.", "v": "--8pJvYNcX4", "ch": "Tina Huang", "m": 20},
+  {"id": "pick-a-claude-model", "n": "Pick a Claude model", "d": "One family, several sizes, very different prices.", "v": "tRi9g3urhyE", "ch": "Eliot Prince", "m": 19},
+  {"id": "use-a-model-in-three-lines", "n": "Use a model in three lines", "d": "Ready-made pipelines for common jobs such as summarising. Older video, same idea.", "v": "QEaBAZQCtwE", "ch": "AssemblyAI", "m": 15},
+  {"id": "open-models-without-a-gpu", "n": "Open models without a GPU", "d": "Let someone else host them and pay per call.", "v": "oxwsizy1Spw", "ch": "Hugging Face", "m": 19},
+  {"id": "gemma-at-home", "n": "Gemma at home", "d": "Google's small open models on an ordinary computer.", "v": "7LEvSOiTWZk", "ch": "Teacher's Tech", "m": 12},
+  {"id": "qwen-at-home", "n": "Qwen at home", "d": "Another small family worth testing against Gemma.", "v": "pwrJ4kiqk-Q", "ch": "Caleb Writes Code", "m": 6},
+  {"id": "serve-a-model-to-many-users", "n": "Serve a model to many users", "d": "A proper inference server shares one GPU between requests.", "v": "OuBxnfPA15g", "ch": "IBM Developer", "m": 11}]}]},
+{"name": "Search by meaning", "why": "Find things that mean the same, even when the words are different.", "build": ["Search your own notes by meaning, and list five questions where keyword search does better."], "done": "It finds the right note even when you use none of its words.", "qs": [["What does it mean when two embeddings are close together?", "The texts have similar meaning, as that embedding model sees it."], ["Can you compare vectors from two different embedding models?", "No. Each model has its own space, so changing model means embedding everything again."], ["Why does a vector index give up a little accuracy?", "Checking every vector is slow. An approximate index finds nearly the best matches much faster."]], 
+ "core": [
+  {"id": "embeddings-and-vector-databases", "n": "Embeddings and vector databases", "d": "Turn text into numbers, store them, then look for near neighbours.", "v": "ySus5ZS0b94", "ch": "Adrian Twarog", "m": 19, "t": "Store ten sentences, then find the closest one to a new sentence."},
+  {"id": "measure-how-close-two-meanings-are", "n": "Measure how close two meanings are", "d": "Cosine similarity compares direction and ignores length.", "v": "e9U0QAFbfLI", "ch": "StatQuest", "m": 10, "t": "Compare two similar sentences and two unrelated ones. Look at the scores."},
+  {"id": "keep-search-fast-at-scale", "n": "Keep search fast at scale", "d": "Checking every vector is slow, so indexes accept a tiny loss of accuracy.", "v": "77QH0Y2PYKg", "ch": "DataMListic", "m": 8, "t": "Explain to yourself why checking a million vectors one by one is slow."},
+  {"id": "choose-an-embedding-model", "n": "Choose an embedding model", "d": "Compare on your own data. Changing later means re-embedding everything.", "v": "djp4205tHGU", "ch": "Weaviate", "m": 4, "t": "Test two models on the same five searches."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "make-embeddings-for-free", "n": "Make embeddings for free", "d": "A small open library that runs on a laptop.", "v": "Ey81KfQ3PQU", "ch": "James Briggs", "m": 6},
+  {"id": "build-a-book-recommender", "n": "Build a book recommender", "d": "A complete project that uses similarity for something other than search.", "v": "Q7mS1VHm3Yw", "ch": "freeCodeCamp.org", "m": 135},
+  {"id": "vectors-beside-your-existing-data", "n": "Vectors beside your existing data", "d": "Often your current database can do this, and you don't need a new one.", "v": "DUxUW0Kg7JM", "ch": "MongoDB", "m": 3}]}]},
+{"name": "Answer from documents", "why": "Give a model your files so that it answers from them and shows where it looked.", "build": ["A bot for one long PDF that quotes the page, and admits when the answer isn't there."], "done": "It quotes the page for each answer, and says so when there is no answer.", "qs": [["When would you fine-tune instead of using RAG?", "When you want to change how the model behaves or writes. For adding facts, especially ones that change, use RAG."], ["What goes wrong if chunks are too small, or too large?", "Too small and they lose their meaning. Too large and the useful part is buried in noise."], ["The answer is wrong. What do you check first?", "Whether the right passage was retrieved. If it was not, better prompting will not help."]], 
+ "core": [
+  {"id": "retrieval-in-fifty-lines", "n": "Retrieval in fifty lines", "d": "Write it plainly once, before you try a framework.", "v": "f9uAG3AQGWM", "ch": "Tech With Tim", "m": 27, "t": "Write the script yourself, using one short document."},
+  {"id": "split-documents-well", "n": "Split documents well", "d": "Cut where the meaning breaks, and keep the headings attached.", "v": "pIGRwMjhMaQ", "ch": "Mervin Praison", "m": 14, "t": "Split one document in two different ways and compare the pieces."},
+  {"id": "find-the-right-passage", "n": "Find the right passage", "d": "Combine exact words with meaning. Each catches what the other misses.", "v": "r0Dciuq0knU", "ch": "IBM Technology", "m": 8, "t": "Ask five questions and check that the right piece comes back."},
+  {"id": "compare-the-approaches", "n": "Compare the approaches", "d": "There are many variations. Add one only when a test shows you need it.", "v": "tLMViADvSNE", "ch": "Cole Medin", "m": 13, "t": "Choose the simplest one that could work for you, and say why."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "re-rank-the-results", "n": "Re-rank the results", "d": "Fetch many quickly, then sort the best few carefully.", "v": "K1F8BIgcoNk", "ch": "Hindsight AI", "m": 14},
+  {"id": "filter-before-you-search", "n": "Filter before you search", "d": "Use dates, owners and types to shrink the pile.", "v": "lnm0PMi-4mE", "ch": "Nate Herk", "m": 15},
+  {"id": "check-the-answers", "n": "Check the answers", "d": "Separate two failures: finding the wrong text, and misreading the right text.", "v": "7_LTU0LA374", "ch": "Logical Lenses", "m": 12},
+  {"id": "go-deep-on-retrieval", "n": "Go deep on retrieval", "d": "A long course for when this becomes your main work.", "v": "sVcwVQRHIc8", "ch": "freeCodeCamp.org", "m": 153}]}]},
+{"name": "Build an agent", "why": "Let the model choose the next step, inside limits that you set.", "build": ["An agent with three tools, a step limit and a log you can read afterwards."], "done": "It finishes a three-step task, stops at its limit and leaves a readable log.", "qs": [["What are the parts of the ReAct loop?", "Reason about what to do, act by using a tool, observe the result, then repeat."], ["Why does every agent need a step limit?", "Without one it can loop for ever and run up a bill."], ["When should you not use an agent?", "When the steps are known in advance. Plain code is cheaper, faster and easier to test."]], 
+ "core": [
+  {"id": "keep-agents-simple", "n": "Keep agents simple", "d": "If a fixed sequence of steps would do, use that.", "v": "D7_ipDqhtwk", "ch": "AI Engineer", "m": 15, "t": "Take an idea for an agent and see if plain code could do it."},
+  {"id": "give-the-model-tools", "n": "Give the model tools", "d": "You describe a function, the model asks for it, and your code decides whether to run it.", "v": "h8gMhXYAv1k", "ch": "IBM Technology", "m": 5, "t": "Write a clear description for one tool, including when not to use it."},
+  {"id": "think-act-look-repeat", "n": "Think, act, look, repeat", "d": "The loop at the heart of nearly every agent.", "v": "vFdIrZyKEwQ", "ch": "Akshay Pachaar", "m": 6, "t": "Act out the loop on paper for \"find me a cheap flight\"."},
+  {"id": "watch-one-built-from-nothing", "n": "Watch one built from nothing", "d": "A live build shows how small the core really is.", "v": "xzXdLRUyjUg", "ch": "AI Engineer", "m": 19, "t": "Write a loop that stops after ten turns, whatever happens."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "try-an-agent-framework", "n": "Try an agent framework", "d": "Google's kit is one example. Compare it with what you wrote by hand.", "v": "44C8u0CDtSo", "ch": "Google for Developers", "m": 19},
+  {"id": "one-agent-or-several", "n": "One agent or several", "d": "Splitting the work helps when the parts are truly separate.", "v": "sAm8aGH3hPw", "ch": "Mason Anderson", "m": 7},
+  {"id": "teach-reusable-skills", "n": "Teach reusable skills", "d": "Package know-how as files the agent opens only when needed.", "v": "CEvIs9y1uog", "ch": "AI Engineer", "m": 16}]}]},
+{"name": "Connect it to everything", "why": "The Model Context Protocol (MCP) lets one integration work in many AI apps.", "build": ["An MCP server for something you use every week."], "done": "An AI app can use your server without help from you.", "qs": [["What are the host, the client and the server?", "The host is the AI app, the client is its connection to one server, and the server offers the tools and data."], ["What problem does MCP solve?", "You write an integration once, and any app that supports the protocol can use it."], ["What should you check before you connect someone else's server?", "Who made it, what it can read or change, and whether you trust the text it sends back."]], 
+ "core": [
+  {"id": "build-a-server-in-python", "n": "Build a server in Python", "d": "Turn your own functions into tools that any compatible app can call.", "v": "DosHnyq78xY", "ch": "freeCodeCamp.org", "m": 73, "t": "Turn one function of your own into a tool."},
+  {"id": "know-who-talks-to-whom", "n": "Know who talks to whom", "d": "The app is the host, it holds clients, and each client talks to one server.", "v": "7KlapF6BfNU", "ch": "Learn with Manoj", "m": 7, "t": "Draw the host, the client and the server, with arrows between them."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "tools-resources-or-prompts", "n": "Tools, resources or prompts", "d": "Three things a server can offer, each controlled by someone different.", "v": "XXh-lrWTMeQ", "ch": "J-HAYER", "m": 19},
+  {"id": "local-or-remote", "n": "Local or remote", "d": "Run it beside the app, or host it and add sign-in.", "v": "zo0NayrbzvY", "ch": "Ryan Banze", "m": 5},
+  {"id": "do-the-full-workshop", "n": "Do the full workshop", "d": "A long session on building agents around the protocol.", "v": "kQmXtrmQ5Zg", "ch": "AI Engineer", "m": 104}]}]},
+{"name": "Prove it works", "why": "A demo works once. A product works on the cases you wrote down.", "build": ["Thirty saved test cases that run every time you change a prompt."], "done": "One command runs all 30 tests and shows what passed.", "qs": [["What should you try before using a model as a judge?", "Fixed checks in code, such as valid JSON or an exact match. They are fast, cheap and repeatable."], ["How do you know whether an AI judge can be trusted?", "Compare its marks with a person's on a sample, and fix the rubric where they disagree."], ["What is a regression test for a prompt?", "Re-running cases that used to pass, to be sure a change has not broken them."]], 
+ "core": [
+  {"id": "learn-how-evals-work", "n": "Learn how evals work", "d": "Test cases, graders and pass rates, explained quickly.", "v": "3rlYBCDK0K4", "ch": "Hamel Husain", "m": 14, "t": "Write five tests that plain code can mark."},
+  {"id": "read-your-failures-first", "n": "Read your failures first", "d": "Look at real mistakes before you choose anything to measure.", "v": "BsWxPI9UM4c", "ch": "Lenny's Podcast", "m": 107, "t": "Read ten real answers and sort the bad ones by cause."},
+  {"id": "avoid-the-usual-mistakes", "n": "Avoid the usual mistakes", "d": "Generic scores feel scientific and often tell you nothing.", "v": "GL0XhAj5LPE", "ch": "Hamel Husain", "m": 28, "t": "Pick one number your users would care about, and drop the rest."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "from-logs-to-judges", "n": "From logs to judges", "d": "Record each step, sort the errors, then let a model grade at scale.", "v": "WlCz8NFnyM4", "ch": "Prompt Engineering", "m": 21},
+  {"id": "pick-your-measures", "n": "Pick your measures", "d": "Choose numbers a user would care about.", "v": "6eOcgYP5D4Q", "ch": "Evidently AI", "m": 5}]}]},
+{"name": "Defend it", "why": "Assume someone will try to break it, and that some text it reads will be hostile.", "build": ["Attack one of your projects with 15 nasty inputs, then fix what gets through."], "done": "The inputs that got through before no longer do.", "qs": [["Why can't a better system prompt fully stop prompt injection?", "The model reads instructions and untrusted text in the same way, so it can be fooled. Limit what it is able to do as well."], ["Name two controls outside the model.", "For example: checking inputs and outputs in code, giving tools the least access they need, or asking a person to approve risky actions."], ["What should you find out before sending customer data to a provider?", "What they keep, for how long, whether they train on it, and whether you have permission to send it."]], 
+ "core": [
+  {"id": "see-the-main-weakness", "n": "See the main weakness", "d": "Models can't reliably tell your instructions from someone else's text.", "v": "rAEqP9VEhe8", "ch": "Computerphile", "m": 12, "t": "Write three inputs that try to make your app ignore its rules."},
+  {"id": "protect-agents-from-hidden-instructions", "n": "Protect agents from hidden instructions", "d": "Limit what the agent may do, not only what it may read.", "v": "5ZA1lTxTH3c", "ch": "IBM Technology", "m": 10, "t": "List what your agent can do, and take away one power it doesn't need."},
+  {"id": "add-guardrails", "n": "Add guardrails", "d": "Check what goes in and what comes out with ordinary code.", "v": "9Ek2cvIHq1c", "ch": "Applied with AI", "m": 11, "t": "Add a length limit, and reject any reply that fails your checks."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "attack-it-yourself", "n": "Attack it yourself", "d": "Red teaming means finding the holes before others do.", "v": "-OUmHDuaPPA", "ch": "AI Lingua", "m": 13},
+  {"id": "look-for-unfair-results", "n": "Look for unfair results", "d": "Test the same request with different names, places and languages.", "v": "gV0_raKR2UQ", "ch": "CrashCourse", "m": 11},
+  {"id": "lock-down-your-endpoints", "n": "Lock down your endpoints", "d": "Rate limits and input checks still matter as much as ever.", "v": "nj5anWY7_6Q", "ch": "ByteGrad", "m": 14}]}]},
+{"name": "See, hear and speak", "why": "Work with pictures and sound. Take only what your product needs.", "build": ["Photograph a receipt and have the app read the total aloud."], "done": "It reads the right total from three different receipts.", "qs": [["Give one use for image understanding in a real product.", "For example, reading totals from receipts, checking photos of damage, or describing pictures for people who can't see them."], ["Why should you check numbers that a model reads from a photo?", "It can misread blurry or unusual text and still sound certain."], ["What must you have before cloning a voice?", "That person's clear permission."]], 
+ "core": [
+  {"id": "what-multimodal-means", "n": "What multimodal means", "d": "One model handling text, pictures and sound together.", "v": "J51oZYcNvP8", "ch": "IBM Technology", "m": 9, "t": "Send a photo to a model and ask what is in it."},
+  {"id": "turn-speech-into-text", "n": "Turn speech into text", "d": "Good transcription now runs on a normal computer.", "v": "HbY51mVKrcE", "ch": "Rob Mulla", "m": 5, "t": "Record 30 seconds of your voice and turn it into text."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "how-models-read-images", "n": "How models read images", "d": "Pictures are cut into patches and treated much like words.", "v": "lOD_EE96jhM", "ch": "IBM Technology", "m": 10},
+  {"id": "turn-text-into-speech", "n": "Turn text into speech", "d": "Generate a voice locally. Never copy a real person's without permission.", "v": "EyzRixV8s54", "ch": "Hussain Mustafa", "m": 11},
+  {"id": "build-a-voice-assistant", "n": "Build a voice assistant", "d": "Listening, thinking and speaking joined together.", "v": "DNWLIAK4BUY", "ch": "Tech With Tim", "m": 33},
+  {"id": "generate-images-from-code", "n": "Generate images from code", "d": "Useful for drafts and product pictures. Check the usage terms.", "v": "w0NESboJIn8", "ch": "United Top Tech", "m": 17}]}]},
+{"name": "Ship it", "why": "Finished and used by ten people beats perfect and unseen.", "build": ["Put one project online, give it to five people, and write down what confused them."], "done": "Five people have used it, and you fixed the first thing that confused them.", "qs": [["Why ship something small first?", "Real users show you what matters. Until then you are guessing."], ["What should you ask a user about?", "Their problem and what they do about it today, not whether they like your idea."], ["What should you watch after launch?", "Cost, speed, errors and the answers people were unhappy with."]], 
+ "core": [
+  {"id": "work-well-with-a-coding-agent", "n": "Work well with a coding agent", "d": "Plan first, keep changes small, and review every line.", "v": "gv0WHhKelSE", "ch": "Anthropic", "m": 26, "t": "Ask an agent for a plan first. Change one thing in it before any code is written."},
+  {"id": "talk-to-users", "n": "Talk to users", "d": "Ask about their problem and their last attempt, not about your idea.", "v": "z1iF1c8w5Lg", "ch": "Y Combinator", "m": 18, "t": "Ask one person how they solve the problem today."},
+  {"id": "watch-it-in-production", "n": "Watch it in production", "d": "Track cost, speed, errors and the answers people disliked.", "v": "5yXLZTIqBsU", "ch": "LangChain", "m": 43, "t": "Log the time and cost of every call for one day."}], 
+ "extra": [{"name": "", "note": "", "items": [{"id": "try-another-coding-tool", "n": "Try another coding tool", "d": "Google's Antigravity is one choice. Pick the one you review best in.", "v": "nTOVIGsqCuY", "ch": "Google Antigravity", "m": 14},
+  {"id": "limit-each-user", "n": "Limit each user", "d": "One person, or one bug, should not be able to spend your whole budget.", "v": "jOc8klqDLmE", "ch": "Shweta Lodha", "m": 10},
+  {"id": "get-your-first-customers", "n": "Get your first customers", "d": "Start by contacting people one at a time.", "v": "hyYCn_kAngI", "ch": "Y Combinator", "m": 23}]}]}
+]
 </script>
 <script>{
-const $=i=>document.getElementById(i),yt=v=>'https://www.youtube.com/watch?v='+v;
-const FIRST=['LPZh9BOjkQs','zjkBMFhNj_g','ysPbXH0LpIE','f9uAG3AQGWM','D7_ipDqhtwk','3rlYBCDK0K4'];
-const dur=m=>m<60?m+' min':(m/60|0)+' h'+(m%60?' '+m%60+' min':'');
-const stages=[];
-for(const l of $('data').textContent.split('\n')){
-  if(!l.trim())continue;
-  if(l.startsWith('# ')){const[name,short,why,build]=l.slice(2).split(' | ');stages.push({name,short,why,build,items:[]})}
-  else{const core=l[0]=='*',[name,desc,v,ch,m]=l.slice(core?1:0).split(' | ');stages.at(-1).items.push({id:name.toLowerCase().replace(/[^a-z0-9]+/g,'-'),name,desc,v,ch,m:+m,core,st:stages.length-1})}
+const $=i=>document.getElementById(i),yt=v=>'https://www.youtube.com/watch?v='+v,G=JSON.parse($('data').textContent),KEY='build-first-ai-path';
+const steps=[];
+G.forEach((s,i)=>{
+  s.core.forEach(t=>steps.push({...t,k:'watch',s:i}));
+  steps.push({id:'build-'+(i+1),k:'build',n:'Build it',s:i},{id:'check-'+(i+1),k:'check',n:'Check yourself',s:i});
+});
+let S={},cur=0,view='learn',msg='',touched=false;
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}').s||{}}catch{}
+const ok=x=>S[x.id]==2,of=i=>steps.filter(x=>x.s==i),first=()=>{const i=steps.findIndex(x=>!ok(x));return i<0?steps.length:i};
+const len=m=>m?', '+(m<60?m+' minutes':(m/60|0)+' h'+(m%60?' '+m%60+' min':'')):'';
+function card(){
+  const x=steps[cur],m=msg?`<p id="msg" role="status">${msg}</p>`:'';
+  if(!x){$('card').innerHTML=m+`<p class="kind">All ${steps.length} steps done</p><h2>You finished the path</h2><p class="d">Pick your best project, polish it and show it to people. The optional topics are in All stages when you need them.</p>`;return}
+  const s=G[x.s],mine=of(x.s),no=mine.indexOf(x)+1,d=ok(x);
+  const top=`<p class="kind">Stage ${x.s+1}, step ${no} of ${mine.length}</p>`;
+  let b;
+  if(x.k=='watch')b=`<h2>${x.n}</h2><p class="d">${x.d}</p><ol class="do"><li><div><h3>Watch</h3><p class="s">${x.near?'Closest video found: ':''}${x.ch}${len(x.m)}</p><a class="btn" href="${yt(x.v)}">Open the video</a>${x.more?` <a class="btn plain" href="${x.more}">Read more</a>`:''}${x.w?`<p class="warn">${x.w}</p>`:''}</div></li><li><div><h3>Try it</h3><p>${x.t}</p></div></li></ol>`;
+  if(x.k=='build')b=`<h2>Build it</h2><p class="d">Now use what you learned in this stage. Make the smallest version that works, without the videos open.</p><ol class="do"><li><div><h3>Make this</h3>${s.build.map(p=>`<p>${p}</p>`).join('')}</div></li><li><div><h3>Stop when</h3><p>${s.done}</p></div></li></ol>`;
+  if(x.k=='check')b=`<h2>Check yourself</h2><p class="d">Answer each question out loud, then open it to compare. If you miss one, go back to that step.</p>${s.qs.map(q=>`<details class="q"><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}`;
+  $('card').innerHTML=m+top+b+`<div class="act">${d?'<button class="btn main" id="go" type="button">Next step</button><button class="btn plain" id="undo" type="button">Mark as not done</button>':`<button class="btn main" id="go" type="button">Done, next step</button>`}${cur?'<button class="btn plain" id="back" type="button">Back</button>':''}</div>`;
 }
-const all=stages.flatMap(s=>s.items),byId=Object.fromEntries(all.map(t=>[t.id,t])),KEY='build-first-ai-path';
-let S={},pace=6,mode='all';
-try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');S=o.s||{};pace=o.pace||6;mode=o.mode||'all'}catch{}
-const st=t=>S[t.id]|0,NAMES=['Not started','Learning','Done'];
-const modes=[['all','All'],['core','Core path'],['0','Not started'],['1','Learning'],['2','Done']];
-$('seg').innerHTML=modes.map(([k,n])=>`<button type="button" id="m-${k}" data-m="${k}">${n}</button>`).join('');
-$('six').innerHTML=FIRST.map(v=>all.find(t=>t.v==v)).map(t=>`<li><a class="v" href="${yt(t.v)}"><span><b>${t.name}</b><small>${t.ch}, ${dur(t.m)}<br>${t.desc}</small></span></a></li>`).join('');
-$('stages').innerHTML=stages.map((s,i)=>`<section class="st" id="stop-${i+1}"><aside><h2>${s.name}</h2><p>${s.why}</p><div class="meter"><i></i></div><p class="mt"></p><div class="build"><h3>Build this</h3><p>${s.build}</p></div></aside><ul>${s.items.map(t=>`<li data-id="${t.id}"><button class="tk" type="button"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11"/><path class="half" d="M13 6a7 7 0 0 1 0 14z"/><path class="chk" d="M8 13.5l3.5 3.5L18.5 10"/></svg></button><div><div class="t">${t.name}${t.core?' <em>Core</em>':''}</div><p>${t.desc}</p><a href="${yt(t.v)}" aria-label="Watch the video for ${t.name}, by ${t.ch}">Watch: ${t.ch}, ${dur(t.m)}</a></div></li>`).join('')}</ul></section>`).join('');
-const rows=[...document.querySelectorAll('li[data-id]')],done=a=>a.filter(t=>st(t)==2).length;
-const nextUp=()=>all.find(t=>st(t)==1)||all.find(t=>t.core&&!st(t))||all.find(t=>!st(t));
-function map(){
-  const W=$('map').clientWidth,cols=W>960?6:W>600?4:3,rh=W>640?132:126,cw=W/cols,n=stages.length,nrows=Math.ceil(n/cols),H=nrows*rh,cur=nextUp()?.st;
-  const pt=i=>{const r=i/cols|0,c=i%cols;return[(r%2?cols-1-c:c)*cw+cw/2,r*rh+30]};
-  let d='';
-  for(let i=0;i<n;i++){const[x,y]=pt(i);if(!i)d=`M0 ${y}H${x}`;else{const[px,py]=pt(i-1);if(py==y)d+=`H${x}`;else{const s=px>W/2?1:-1,b=Math.min(cw/2-17,rh/2);d+=`h${s*(cw/2-17-b)}a${b} ${rh/2} 0 0 ${s>0?1:0} 0 ${rh}H${x}`}}}
-  const R=23,C=2*Math.PI*R;
-  $('map').style.height=H+'px';
-  $('map').innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${d}" fill="none" stroke="#0b5f52" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#7fb3a6" stroke-width="2" stroke-dasharray="10 12"/>${stages.map((s,i)=>{const[x,y]=pt(i),f=done(s.items)/s.items.length,h=i==cur;return`<circle cx="${x}" cy="${y}" r="28" fill="#00463c"/><circle cx="${x}" cy="${y}" r="${R}" fill="${f==1?'#e6f5c8':h?'#ff6f59':'#00463c'}" stroke="#2f7a6c" stroke-width="5"/><circle cx="${x}" cy="${y}" r="${R}" fill="none" stroke="#e6f5c8" stroke-width="5" stroke-dasharray="${f*C} ${C}" transform="rotate(-90 ${x} ${y})"/><text x="${x}" y="${y+6}" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="17" fill="${f==1?'#00463c':h?'#2a0803':'#fff'}">${i+1}</text>`}).join('')}</svg>`+stages.map((s,i)=>{const[x,y]=pt(i);return`<a href="#stop-${i+1}" style="left:${x}px;top:${y-28}px;--w:${cw-8}px"><b>${s.short}</b><span>${done(s.items)} of ${s.items.length}</span></a>`}).join('');
+function side(){
+  const i=steps[cur]?.s??G.length-1,s=G[i];
+  $('sn').textContent=`Stage ${i+1} of ${G.length}`;$('st').textContent=s.name;$('sw').textContent=s.why;
+  $('path').innerHTML=of(i).map((x,j)=>`<li><button type="button" data-id="${x.id}" class="${ok(x)?'ok':''} ${x==steps[cur]?'on':''}"${x==steps[cur]?' aria-current="step"':''}><i>${ok(x)?'✓':j+1}</i><span>${x.n}</span></button></li>`).join('');
 }
-function paint(){
-  for(const r of rows){const t=byId[r.dataset.id],s=st(t);r.dataset.s=s;r.firstChild.setAttribute('aria-label',`${t.name}: ${NAMES[s]}. Change`);r.firstChild.title=NAMES[s]}
-  stages.forEach((s,i)=>{const e=$('stop-'+(i+1)),k=done(s.items);e.querySelector('.meter i').style.width=100*k/s.items.length+'%';e.querySelector('.mt').textContent=`${k} of ${s.items.length} done`});
-  const core=all.filter(t=>t.core);
-  $('n').textContent=done(all);$('nsub').textContent=`of ${all.length} lessons done, ${done(core)} of ${core.length} core`;
-  const n=nextUp();
-  $('nlab').textContent=!n?'Finished':st(n)==1?'Learning now':n.core?`Next on the core path, stop ${n.st+1}`:`Core path done. Next, stop ${n.st+1}`;
-  $('nname').textContent=n?n.name:'You have covered the whole map';$('ndesc').textContent=n?n.desc:'Pick a build project and ship it.';
-  $('nbtn').hidden=$('nres').hidden=!n;if(n){$('nbtn').textContent=st(n)==1?'Mark as done':'Start this';$('nres').href=yt(n.v)}
-  $('pace').value=pace;$('pv').textContent=pace+(pace==1?' lesson':' lessons')+' a week';
-  const left=core.length-done(core),la=all.length-done(all),when=k=>{const x=new Date;x.setDate(x.getDate()+Math.ceil(k/pace*7));return x.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})};
-  $('fin').innerHTML=left?`<strong>Core path by ${when(left)}</strong><br>Everything by ${when(la)}`:la?`<strong>Core path done</strong><br>Everything by ${when(la)}`:'<strong>All done</strong>';
-  map();
+function list(){
+  const open=[...document.querySelectorAll('.sg')].map(e=>e.open),fresh=!open.length,at=steps[cur]?.s;
+  $('sl').innerHTML=G.map((s,i)=>{const m=of(i),k=m.filter(ok).length,n=s.extra.reduce((a,g)=>a+g.items.length,0);return`<details class="sg ${k==m.length?'ok':''}"${(fresh?i==at:open[i])?' open':''}><summary><i class="n">${k==m.length?'✓':i+1}</i><b>${s.name}</b><span>${k} of ${m.length}</span></summary><div class="sb"><ol>${m.map((x,j)=>`<li><button type="button" data-id="${x.id}" class="${ok(x)?'ok':''}">${j+1}. ${x.n}${ok(x)?' ✓':''}</button></li>`).join('')}</ol>${n?`<details class="ex"><summary>${n} optional topic${n>1?'s':''}</summary>${s.extra.map(g=>`${g.name?`<h3>${g.name}</h3>`:''}${g.note?`<p class="nt">${g.note}</p>`:''}<ul>${g.items.map(t=>`<li><a href="${yt(t.v)}">${t.n}</a><br>${t.d}${t.w?`<p class="warn">${t.w}</p>`:''}</li>`).join('')}</ul>`).join('')}</details>`:''}</div></details>`}).join('');
 }
-function filter(){
-  const q=$('q').value.trim().toLowerCase();let any=0;
-  for(const r of rows){const t=byId[r.dataset.id];r.hidden=!((mode=='all'||(mode=='core'?t.core:st(t)==mode))&&(!q||(t.name+' '+t.desc+' '+t.ch+' '+stages[t.st].name).toLowerCase().includes(q)));any+=!r.hidden}
-  document.querySelectorAll('.st').forEach(e=>e.hidden=!e.querySelector('li:not([hidden])'));
-  $('none').hidden=!!any;
-  document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==mode));
+function draw(){
+  const k=steps.filter(ok).length;$('bar').style.width=100*k/steps.length+'%';$('count').textContent=`${k} of ${steps.length} steps done`;
+  $('learn').hidden=view!='learn';$('all').hidden=view!='all';$('t-learn').setAttribute('aria-pressed',view=='learn');$('t-all').setAttribute('aria-pressed',view=='all');
+  card();side();list();
 }
-const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({s:S,pace,mode}))}catch{$('save').textContent='This browser is blocking storage, so progress will be lost when you close the page.'}};
-function setS(t,v){S={...S,[t.id]:v};keep();paint()}
-$('stages').addEventListener('click',e=>{const b=e.target.closest('.tk');if(b){const t=byId[b.parentNode.dataset.id];setS(t,(st(t)+1)%3)}});
-$('nbtn').onclick=()=>{const t=nextUp();if(t)setS(t,st(t)+1)};
-$('seg').onclick=e=>{const m=e.target.dataset.m;if(m){mode=m;keep();filter()}};
-$('q').oninput=filter;
-$('pace').oninput=e=>{pace=+e.target.value;keep();paint()};
-$('map').addEventListener('click',e=>{if(e.target.closest('a')&&(mode!='all'||$('q').value)){mode='all';$('q').value='';filter()}});
-paint();filter();
-let lw=0;const mapRO=new ResizeObserver(()=>{const w=$('map').clientWidth;if(w!=lw){lw=w;map()}});mapRO.observe($('map'));
+function show(i){cur=i;touched=true;view='learn';draw();scrollTo(0,0);$('card').focus({preventScroll:true})}
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({s:S}))}catch{$('save').textContent='This browser is blocking storage, so progress will be lost when you close the page.'}};
+let save=()=>{};
+function mark(x,v){S={...S,[x.id]:v};keep();save(x.id,v)}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.id){msg='';show(steps.findIndex(x=>x.id==b.dataset.id))}
+  else if(b.id=='go'){
+    const x=steps[cur],was=of(x.s).every(ok);if(!ok(x))mark(x,2);
+    const full=!was&&of(x.s).every(ok);let n=cur+1;while(n<steps.length&&ok(steps[n]))n++;
+    if(n==steps.length)n=first();
+    msg=full&&steps[n]?`Stage ${x.s+1} finished. Next: ${G[steps[n].s].name}.`:'';show(n)}
+  else if(b.id=='undo'){mark(steps[cur],0);msg='';touched=true;draw()}
+  else if(b.id=='back'){msg='';show(cur-1)}
+  else if(b.id=='t-learn'){view='learn';draw()}
+  else if(b.id=='t-all'){view='all';draw()}
+});
+cur=first();draw();
+
 }</script>
 </body></html>
